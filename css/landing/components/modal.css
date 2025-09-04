@@ -1,0 +1,90 @@
+.modal {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 300;
+	background: rgba(29, 29, 27, 0.60);
+	overflow-y: auto;
+	opacity: 0;
+	visibility: hidden;
+	transition: all 0.15s linear;
+    overflow-x: hidden;
+}
+.modal__header-title{
+	font-family: var(--fotnMonseratt);
+}
+h2.modal__header-title{
+	font-size: 36px;
+	line-height: 48px;
+}
+.modal--show { 
+	opacity: 1;
+	visibility: visible;
+}
+
+.modal--show .modal__dialog {
+	transform: none;
+}
+
+.modal__dialog {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100%;
+	margin: auto;
+	padding: 16px;
+	transform: translate(0, -20px);
+	transition: transform .3s ease-out;
+}
+
+.modal__dialog--500 {max-width: 540px;}
+.modal__dialog--892 {max-width: 924px;}
+.modal__dialog--485 {max-width: 517px;}
+.modal__content {
+    display: flex;
+	flex-direction: column;
+	width: 100%;
+	background-color: #fff;
+	border-radius: 36px;
+	transition: all 0.3s ease-out;
+	position: relative;
+	
+}
+
+.modal__body {
+	padding: 15px 48px 42px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.modal__header {
+    padding: 42px 68px 15px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+}
+
+.modal__footer {
+	padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal__title{
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 21px;
+}
+.btn-close{
+    position: absolute;
+    top: 0%;
+    right: 0%;
+    font-size: 16px;
+    line-height: 16px;
+    cursor: pointer;
+}

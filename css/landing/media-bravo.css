@@ -1,0 +1,84 @@
+@media (max-width: 1199.98px) {
+    
+}
+
+@media (max-width: 991.98px) {
+
+}
+
+@media (max-width: 767.98px) {
+    body {
+        --h1Size: 34px;
+        --h2Size: 28px;
+        --h3Size: 26px;
+    }
+    h1 {
+        line-height: 54px;
+    }
+    .first-screen-section {
+        padding: 50px 0;
+    }
+    .first-screen-title,
+    .first-screen-text,
+    .setion-title,
+    .footer-baner .section-text,
+    .footer-baner .setion-title {
+        margin-bottom: 24px;
+    }
+    .section {
+        padding: 50px 0;
+    }
+    .section-row:not(:last-child) {
+        margin-bottom: 50px;
+    }
+    .g-90 {
+        --bs-gutter-x: 50px;
+        --bs-gutter-y: 50px;
+    }
+    .section-head-row {
+        margin-bottom: 50px;
+    }
+    .footer-baner {
+        padding: 24px;
+    }
+    .card-body {
+        padding: 24px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+    }
+    .footer-logo {
+        margin-bottom: 20px;
+    }
+    .footer-list {
+        margin-bottom: 20px;
+    }
+    .footer-baner {
+        background-position: center;
+    }
+    .steps-list__block-text {
+        max-width: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .video-wrapper {
+        height: 250px;
+    }
+}
+
+@media (min-width: 576px) {
+    
+}
+
+@media (min-width: 768px) {
+
+}
+
+@media (min-width: 992px) {
+
+}
+
+@media (min-width: 1200px) {
+
+}

@@ -1,0 +1,143 @@
+:root {
+    --defaultTextColor: #1A1A1A;
+    --white: #fff;
+    --white-60: rgba(255, 255, 255, .6);
+    --primary: #0E34A0;
+    --secondary: rgba(26, 26, 26, .6);
+    --warning: yellow;
+    --danger: red;
+    /* tipografy */
+    --fotnFamily: 'Inter', sans-serif;
+    --fotnMonseratt:'Montserrat', sans-serif;
+    --defaultFontSize: 16px;
+    --defaultLineHeight: 18px;
+    --h1Size: 48px;
+    --h2Size: 36px;
+    --h3Size: 32px;
+    --h4Size: 20px;
+    --h5Size: 16px;
+    --defaultRaduis: 24px;
+    --header-fixed-padding: 72px;
+}
+
+body {
+    font-size: 100%;
+    font-weight: normal;
+    font-family: var(--fotnFamily);
+    font-weight: 400;
+    font-size: var(--defaultFontSize);
+    line-height: var(--defaultLineHeight);
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    color: var(--defaultTextColor);
+}
+
+body.lock {
+    overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit;
+    font-weight: bold;
+    font-family: var(--fotnMonseratt);
+    line-height: 120%;
+    color: var(--defaultTextColor);
+}
+
+h1 {
+    font-size: var(--h1Size);
+    line-height: 68px;
+}
+
+h2 {
+    font-size: var(--h2Size);
+}
+
+h3 {
+    font-size: var(--h3Size);
+}
+
+h4 {
+    font-size: var(--h4Size);
+    font-weight: 600;
+}
+
+h5 {
+    font-size: var(--h5Size);
+    font-weight: 600;
+}
+
+.input,
+.textarea {
+    padding: 10px 0;
+    font-size:  var(--defaultFontSize);
+    width: 100%;
+    background-color: transparent;
+    border-bottom: 1px solid #BABDDB;
+}
+input,
+button,
+textarea {
+    font-family: var(--fotnFamily);
+}
+
+.radius-default {
+    border-radius: var(--defaultRaduis);
+}
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100%;
+    overflow: hidden;
+}
+.header-fixed {
+    padding-top: var(--header-fixed-padding);
+}
+.content {
+    flex: auto;
+}
+.container {
+    max-width: 1230px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 15px;
+}
+
+/* colors */
+
+.color-primary {
+    color: var(--primary)!important;
+}
+.color-danger {
+    color: var(--danger);
+}
+.color-warning {
+    color: var(--warning);
+}
+.color-secondary {
+    color: var(--secondary);
+}
+.color-white {
+    color: var(--white)!important;
+}
+/* bg-colors */
+
+.bg-primary {
+    background-color: var(--primary);
+}
+.bg-danger {
+    background-color: var(--danger);
+}
+.bg-warning {
+    background-color: var(--warning);
+}
+.bg-secondary {
+    background-color: var(--secondary);
+}

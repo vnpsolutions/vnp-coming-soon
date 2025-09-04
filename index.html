@@ -1,309 +1,736 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
+
+<!-- Mirrored from www.vnpsolutions.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 25 Jun 2025 11:56:23 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VNP Solutions - Down for Maintenance</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>VNP | Verified Next Payment Solutions</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.1/build/css/intlTelInput.css">
+    <link rel="stylesheet" href="css/bootstrap-grid.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/landing/global.css">
+    <link rel="stylesheet" href="css/landing/components/components.css">
+    <link rel="stylesheet" href="css/landing/main-alpha.css">
+    <link rel="stylesheet" href="css/landing/main-bravo.css">
+    <link rel="stylesheet" href="css/landing/main-charlie.css">
+    <link rel="stylesheet" href="css/landing/main-delta.css">
+    <link rel="stylesheet" href="css/landing/media-alpha.css">
+    <link rel="stylesheet" href="css/landing/media-bravo.css">
+    <link rel="stylesheet" href="css/landing/media-charlie.css">
+    <link rel="stylesheet" href="css/landing/media-delta.css">
+    <link rel="stylesheet" href="css/custom.css">
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            min-height: 100vh;
-            background: linear-gradient(135deg, #dbeafe 0%, #ffffff 100%);
-            display: flex;
-            flex-direction: column;
-        }
+    
+        <!-- <script src="https://www.google.com/recaptcha/api.js?render=6LfT7mspAAAAAPcxpo_ow8Y5q2NDXS9OvszJTdaW"></script> -->
 
-        .container {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 3rem 1rem;
-        }
 
-        .content {
-            max-width: 48rem;
-            text-align: center;
-        }
 
-        .logo {
-            margin-bottom: 3rem;
-            display: flex;
-            justify-content: center;
-        }
 
-        .logo img {
-            height: 8rem;
-            width: auto;
-        }
-
-        .icon-container {
-            margin-bottom: 2rem;
-            display: flex;
-            justify-content: center;
-        }
-
-        .icon-bg {
-            background-color: #2563eb;
-            padding: 1.5rem;
-            border-radius: 50%;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-        }
-
-        .wrench-icon {
-            width: 4rem;
-            height: 4rem;
-            stroke: white;
-            stroke-width: 2;
-            fill: none;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            font-weight: bold;
-            color: #111827;
-            margin-bottom: 1.5rem;
-            text-wrap: balance;
-        }
-
-        .highlight {
-            color: #2563eb;
-        }
-
-        .subtitle {
-            font-size: 1.25rem;
-            color: #4b5563;
-            margin-bottom: 2rem;
-            font-weight: 500;
-            text-wrap: pretty;
-        }
-
-        .info-card {
-            background: white;
-            border: 1px solid #dbeafe;
-            border-radius: 0.75rem;
-            padding: 2rem;
-            margin-bottom: 2rem;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-        }
-
-        .info-header {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1.5rem;
-        }
-
-        .clock-icon-bg {
-            background-color: #2563eb;
-            padding: 0.75rem;
-            border-radius: 50%;
-            margin-right: 1rem;
-        }
-
-        .clock-icon {
-            width: 1.5rem;
-            height: 1.5rem;
-            stroke: white;
-            stroke-width: 2;
-            fill: none;
-        }
-
-        .info-title {
-            font-size: 1.25rem;
-            font-weight: bold;
-            color: #2563eb;
-        }
-
-        .info-text {
-            color: #374151;
-            font-size: 1.125rem;
-        }
-
-        .contact-section {
-            margin-top: 2rem;
-        }
-
-        .contact-title {
-            color: #374151;
-            font-weight: 600;
-            font-size: 1.125rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .contact-buttons {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-            align-items: center;
-        }
-
-        .contact-btn {
-            display: flex;
-            align-items: center;
-            padding: 0.75rem 1.5rem;
-            border-radius: 0.5rem;
-            text-decoration: none;
-            font-weight: 500;
-            transition: all 0.2s;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-        }
-
-        .btn-primary {
-            background-color: #2563eb;
-            color: white;
-        }
-
-        .btn-primary:hover {
-            background-color: #1d4ed8;
-        }
-
-        .btn-secondary {
-            background-color: white;
-            color: #2563eb;
-            border: 2px solid #2563eb;
-        }
-
-        .btn-secondary:hover {
-            background-color: #eff6ff;
-        }
-
-        .contact-icon {
-            width: 1.25rem;
-            height: 1.25rem;
-            margin-right: 0.75rem;
-            stroke: currentColor;
-            stroke-width: 2;
-            fill: none;
-        }
-
-        .update-card {
-            margin-top: 3rem;
-            padding: 1.5rem;
-            background-color: #2563eb;
-            color: white;
-            border-radius: 0.75rem;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-        }
-
-        .update-text {
-            font-size: 1.125rem;
-            font-weight: 500;
-        }
-
-        footer {
-            width: 100%;
-            padding: 2rem 1rem;
-            background: white;
-            border-top: 4px solid #2563eb;
-        }
-
-        .footer-content {
-            max-width: 72rem;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .footer-text {
-            color: #4b5563;
-            font-weight: 500;
-        }
-
-        @media (min-width: 640px) {
-            .contact-buttons {
-                flex-direction: row;
-                justify-content: center;
-            }
-        }
-
-        @media (min-width: 768px) {
-            h1 {
-                font-size: 3.75rem;
-            }
-
-            .subtitle {
-                font-size: 1.5rem;
-            }
-
-            .logo img {
-                height: 10rem;
-            }
-        }
-    </style>
 </head>
+
 <body>
-    <main class="container">
-        <div class="content">
-            <div class="logo">
-                <img src="VNP-logo.svg" alt="VNP Solutions">
-            </div>
-
-            <div class="icon-container">
-                <div class="icon-bg">
-                    <svg class="wrench-icon" viewBox="0 0 24 24">
-                        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-                    </svg>
+    <header class="header">
+        <div class="container">
+            <div class="header__body">
+                <a href="index.html" class="logo header__logo"><img src="img/VNP-logo.svg" alt=""></a>
+                <nav class="header__menu">
+                    <ul class="header__list">
+                        <li><a href="#about" class="header__link go_to">About</a></li>
+                        <li><a href="#analysis" class="header__link go_to">OTA Booking Revenue Analysis</a></li>
+                        <li><a href="#services" class="header__link go_to">OTA Billing Services</a></li>
+                        <!-- <li><a href="#" class="header__link" data-modal="#contact-us">Contact Us</a></li> -->
+                    </ul>
+                </nav>
+                <div class="header__actions">
+                    <!-- <a href="https://app.vnpsolutions.com/login"  class="btn btn--lg" data-modal1="#contact-us">Login</a> -->
+                    <!-- <a href="https://app.vnpsolutions.com/register" class="btn btn--primary btn--lg rounded-full" data-modal1="#contact-us">Sign Up</a> -->
+                    
+                </div>
+                <div class="header__burger">
+                    <span></span>
                 </div>
             </div>
+        </div>
+    </header>
 
-            <h1>We'll Be <span class="highlight">Back Soon!</span></h1>
-
-            <p class="subtitle">
-                VNP Solutions is currently undergoing scheduled maintenance to improve your experience.
-            </p>
-
-            <div class="info-card">
-                <div class="info-header">
-                    <div class="clock-icon-bg">
-                        <svg class="clock-icon" viewBox="0 0 24 24">
-                            <circle cx="12" cy="12" r="10"/>
-                            <polyline points="12,6 12,12 16,14"/>
-                        </svg>
+    <div class="wrapper header-fixed">
+        <main class="content">
+                <section class="first-screen-section">
+        <div class="container">
+            <div class="row items-center first-section-row" style="--bs-gutter-y: 50px;">
+                <div class="col-lg-6">
+                    <h1 class="first-screen-title">Time Is Running Out! Collect <span class="title-decore">The
+                            Revenues</span> You Are Owed!</h1>
+                    <p class="first-screen-text">Unlock unclaimed OTA revenues and reclaim what's rightfully
+                        owed to you with VNP Solutions. Take control of your earnings and close the revenue gap
+                        today.</p>
+                    <div class="section-actions">
+                        <!-- <a href="https://app.vnpsolutions.com/register" class="btn btn--primary btn--lg rounded-full" data-modal1="#contact-us">Get Started</a> -->
+                        <!-- <a href="https://app.vnpsolutions.com/register" class="btn btn--lg color-primary font-[500]" data-modal1="#contact-us"> -->
+                            <!-- <span class="ico-btn">
+                                <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15 5.375L6.75 13.625L3 9.875" stroke="#0E34A0" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span> -->
+                            <!-- <span>Get started for Free</span> -->
+                        </a>
                     </div>
-                    <span class="info-title">Expected Downtime - 24 hours</span>
                 </div>
-                <p class="info-text">
-                    We're working hard to get everything back online. Our services should be restored within the next few hours.
-                </p>
+                <div class="col-lg-6 flex justify-end relative">
+                    <img src="img/first-bg-image.png" class="image-bg" alt="">
+                    <div class="image-text-wrapper">
+                        <img src="img/circle-text.svg" class="image-circle" alt="">
+                        <div class="first-section-image">
+                            <img src="img/first-screen-image-2.png" alt="">
+                        </div>
+                    </div>
+                </div>
             </div>
-
-            <!-- <div class="contact-section">
-                <p class="contact-title">Need immediate assistance? Contact us:</p>
-                <div class="contact-buttons">
-                    <a href="mailto:support@vnpsolutions.com" class="contact-btn btn-primary">
-                        <svg class="contact-icon" viewBox="0 0 24 24">
-                            <path d="m4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2h-16c-1.1 0-2-.9-2-2v-12c0-1.1.9-2 2-2z"/>
-                            <polyline points="22,6 12,13 2,6"/>
-                        </svg>
-                        support@vnpsolutions.com
-                    </a>
-                    <a href="tel:+1234567890" class="contact-btn btn-secondary">
-                        <svg class="contact-icon" viewBox="0 0 24 24">
-                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                        </svg>
-                        (123) 456-7890
-                    </a>
+            <ul class="steps-list">
+                <li class="steps-list__item">
+                    <div class="steps-list__block">
+                        <div class="steps-list__block-icon">
+                            <img src="img/arrow-rotate.svg" alt="">
+                        </div>
+                        <h5 class="steps-list__block-text">OTA Revenue Recovery</h5>
+                    </div>
+                </li>
+                <li class="steps-list__item">
+                    <div class="steps-list__block">
+                        <div class="steps-list__block-icon">
+                            <img src="img/hotel-building.svg" alt="">
+                        </div>
+                        <h5 class="steps-list__block-text">Experienced Hotel Owners / Operators</h5>
+                    </div>
+                </li>
+                <li class="steps-list__item">
+                    <div class="steps-list__block">
+                        <div class="steps-list__block-icon">
+                            <img src="img/calendar-modern-checkmark.svg" alt="">
+                        </div>
+                        <h5 class="steps-list__block-text">Proprietary Recovery Process</h5>
+                    </div>
+                </li>
+                <li class="steps-list__item">
+                    <div class="steps-list__block">
+                        <div class="steps-list__block-icon">
+                            <img src="img/coins-document-chart.svg" alt="">
+                        </div>
+                        <h5 class="steps-list__block-text">Annual Revenue Estimate</h5>
+                    </div>
+                </li>
+                <li class="steps-list__item">
+                    <div class="steps-list__block">
+                        <div class="steps-list__block-icon">
+                            <img src="img/search-chart-middle.svg" alt="">
+                        </div>
+                        <h5 class="steps-list__block-text">Retrospective Analysis</h5>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section class="section bg-primary color-white">
+        <div class="container">
+            <div class="row items-center relative z-0" style="--bs-gutter-y: 50px;">
+                <div class="col-lg-7 relative">
+                    <img src="img/blue-section-bg.png" class="image-bg" alt="">
+                    <div class="video-wrapper">
+                        <div class="video">
+                            <div class="btn--play-wrapper">
+                                <button class="btn btn--play">
+                                    <svg width="18" height="22" viewBox="0 0 18 22" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M18 11L-9.78799e-07 21.3923L-7.02746e-08 0.607695L18 11Z"
+                                            fill="#1A1A1A" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <video preload="none" 
+                                poster="img/Screenshot_poster.png"
+                                src="video/preview-2.mp4"
+                                class="js-video video-player lazy" 
+                                playsinline
+                                muted
+                                >
+                                
+                            </video>
+                        </div>
+                    </div>
                 </div>
-            </div> -->
+                <div class="col-lg-5 flex ">
 
-            <div class="update-card">
-                <p class="update-text">
-                    For real-time updates, follow us on social media or check back here shortly.
-                </p>
+                    <div class="text-right-block">
+                        <h2 class="setion-title">Verified Next<br> Payment Solutions</h2>
+                        <div class="section-text">
+                            <p>
+                                If you are a hotel partner with certain OTA's….you are not collecting 100% of
+                                the revenues booked with you. Many OTA's report Millions of dollars in
+                                “Uncollected” revenues from hotel partners each month.
+                            </p>
+                            <p>
+                                VNP Solutions is owned by two hotel owners/operators with over 35+ years of
+                                leadership experience in the hospitality industry.
+                            </p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </main>
+    </section>
+    <section class="section" id="about">
+        <div class="container">
+            <div class="row g-90 section-row items-center">
+                <div class="col-lg-6">
+                    <h2 class="setion-title">
+                        Unlocking Hidden <br>OTA Revenue
+                    </h2>
+                    <div class="section-text">
+                        <p>
+                            We provide a comprehensive OTA Revenue Recovery Booking Analysis using our own
+                            proprietary process that reconciles lost revenues from OTA bookings. These revenues
+                            are lost in many ways from billing errors , to the guests canceling bookings on
+                            non-refundable reservations as well as no shows and early departures that do not get
+                            manually charged.
+                        </p>
+                        <p>
+                            Regardless of how it happens, it happens too often and goes as missed revenues. It is
+                            estimated that OTA’s keep over $500 Million annually because of this loophole.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6 relative">
+                    <img src="img/first-bg-image.png" class="image-bg" alt="">
+                    <div class="image-section-wrapper">
+                        <img src="img/section-1-2.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="row g-90 section-row items-center">
+                <div class="col-lg-6 relative">
+                    <img src="img/first-bg-image.png" class="image-bg" alt="">
+                    <div class="image-section-wrapper">
+                        <img src="img/section-2-2.png" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="setion-title">
+                        Boosting Earnings with Retroactive OTA Revenue
+                    </h2>
+                    <div class="section-text">
+                        <p>
+                            Our service can go back about a full year depending on each property’s OTA
+                            agreement, (sometimes it can be six months) and finds those bookings for you through
+                            a free Analysis. Once these bookings are identified, we hand off the entire list
+                            along with payment details for you to expect/process payments from the OTA.
+                        </p>
+                        <p>
+                            We always emphasize that this is not a bash on how accounting is done, nor if
+                            something is broken, but merely a loophole that OTA’s do not have an obligation to
+                            tell you about.
+                        </p>
+                    </div>
+                </div>
 
-    <footer>
-        <div class="footer-content">
-            <p class="footer-text">© 2025 VNP Solutions. All rights reserved.</p>
+            </div>
         </div>
-    </footer>
+    </section>
+    <section class="section bg-gray" id="analysis">
+        <div class="container">
+            <div class="section-head-row text-center">
+                <h2 class="setion-title">OTA Revenue Recovery Booking Analysis</h2>
+                <p class="section-text">We perform OTA Revenue Recovery Booking Analysis for hotels worldwide.
+                </p>
+            </div>
+            <div class="row g-90">
+                <div class="col-lg-5">
+                    <div class="section-text">
+                        <p>Since 2012, our analysis for over 20,000 hotels/resorts have recovered over
+                            $300million in uncollected funds owed due to simple margin of errors.</p>
+                        <p>All of our services are conducted remotely using only the access to each hotel's OTA
+                            Extranet platform. We do not need access to any on-site systems such as the hotel's
+                            Property Management System (PMS). This additionally helps avoid any PCI compliance
+                            issues.</p>
+                    </div>
+                    <!-- <a href="https://app.vnpsolutions.com/register" class="btn btn--primary btn--lg rounded-full" data-modal1="#contact-us">Get Started</a> -->
+                </div>
+                <div class="col-lg-7 relative">
+                    <img src="img/gray-bg-section.png" class="image-bg" alt="">
+                    <div class="row g-32">
+                        <div class="col-md-6">
+                            <div class="card card-shadow">
+                                <div class="card-body">
+                                    <div class="card-icon">
+                                        <img src="img/arrow-rotate-blue.svg" alt="">
+                                    </div>
+                                    <h4 class="card-title">Revenue Recovery Booking Analysis</h4>
+                                    <p class="section-text">OTA Revenue Recovery Booking Analysis are conducted
+                                        absolutely FREE of charge</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card card-shadow">
+                                <div class="card-body">
+                                    <div class="card-icon">
+                                        <img src="img/hand-coins-currency.svg" alt="">
+                                    </div>
+                                    <h4 class="card-title">Fee Based on Recovered Funds</h4>
+                                    <p class="section-text">VNP Solutions will only charge a fee of total funds
+                                        identified and “collected”</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section bg-primary color-white">
+        <div class="container">
+            <div class="row  g-90 relative z-0">
+                <div class="col-lg-6 relative">
+                    <img src="img/blue-section-bg.png" class="image-bg" alt="">
+                    <div class="image-section-wrapper">
+                        <img src="img/section-blue-2-image-2.png" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="setion-title">OTA Billing Services</h2>
+                    <div class="section-text">
+                        <p>Once we have identified the vulnerability with a hotel’s OTA’s billing/collection
+                            process, hotels are motivated to subscribe to our automated Billing Services. Our
+                            proprietary process provides accurate billing services and guarantee collection of
+                            100% of the revenues due.</p>
+                        <p>​Most hotels are currently paying an average of 3% in credit card fees when they
+                            charge OTA’s Virtual Card.</p>
+                        <p>​Our billing services will drastically cut these fees and only charge 1% and
+                            eliminate the need to ever conduct an OTA Revenue Recovery Booking Analysis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="services">
+        <div class="container">
+
+            <h2 class="setion-title text-center">Benefit Of Using Our OTA Billing Services</h2>
+            <div class="row g-24">
+                <div class="col-lg-4">
+                    <div class="card card-secondary">
+                        <div class="card-body card-body-24">
+                            <div class="card-icon">
+                                <img src="img/coins-percent-arrow-up.svg" alt="">
+                            </div>
+                            <h4 class="card-title">Save Income</h4>
+                            <div class="section-text">
+                                <p>Our Billing Services has saved hotels an average of $16,000/year in credit
+                                    card fees!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card card-secondary">
+                        <div class="card-body card-body-24">
+                            <div class="card-icon">
+                                <img src="img/gold-bars-shining-stars.svg" alt="">
+                            </div>
+                            <h4 class="card-title">100% of the Revenues</h4>
+                            <div class="section-text">
+                                <p>Because our Billing Services will collect 100% of the revenues owed, there
+                                    will never be a need to conduct an analysis of the hotels collection efforts
+                                    for a fee.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card card-secondary">
+                        <div class="card-body card-body-24">
+                            <div class="card-icon">
+                                <img src="img/calendar-schedule_1.svg" alt="">
+                            </div>
+                            <h4 class="card-title">Retroactive Analysis</h4>
+                            <div class="section-text">
+                                <p>Identify and recover overlooked bookings for up to a year (or six months,
+                                    depending on OTA agreements).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        </main>
+        
+        <a href="#" class="scroll_to_top"></a>
+        
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-top relative">
+                    <img src="img/circle-text.svg" class="image-circle" alt="">
+                    <div class="footer-baner">
+                        <div class="footer-baner__content">
+                            <h3 class="setion-title">Collect <span>100% Revenues</span> Now!</h3>
+                            <div class="section-text">
+                                <p>Unlock the full potential of your earnings by collecting 100% of your revenues
+                                    starting today. Don't leave money on the table; take charge of your financial
+                                    success and collect every penny you're owed now!</p>
+                            </div>
+                            <div class="section-actions">
+                                <!-- <a href="https://app.vnpsolutions.com/register" class="btn btn--white btn--lg rounded-full" data-modal1="#contact-us">Get Started</a> -->
+                                <!-- <a href="https://app.vnpsolutions.com/register" class="btn btn--lg color-white" data-modal1="#contact-us">
+                                    <span class="ico-btn">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M15 4.875L6.75 13.125L3 9.375" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                    </span> -->
+                                    <!-- <span>Get started for Free</span> -->
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                   
+                    <a href="index.html" class="footer-logo">
+                        <img src="img/VNP-logo.svg" alt="">
+                    </a>
+                    
+                    <ul class="footer-list">
+                        <li>
+                            <span class="px-[18px]">&copy; 2025 VNP Solutions</span>
+                        </li>
+                        <li>
+                            <a href="privacy.html" class="font-[500]">Privacy Policy</a>
+                        </li>
+                        <li>
+                            <a href="terms.html" class="font-[500]">Terms of Service</a>
+                        </li>
+                        <li>
+                            <!-- <a href="#" class="font-[500]" data-modal="#contact-us">Contact Us</a> -->
+                        </li>
+                    </ul>
+                    <ul class="social-list">
+                        <li>
+                            <a href="#" class="btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22.46 6C21.69 6.35 20.86 6.58 20 6.69C20.88 6.16 21.56 5.32 21.88 4.31C21.05 4.81 20.13 5.16 19.16 5.36C18.37 4.5 17.26 4 16 4C13.65 4 11.73 5.92 11.73 8.29C11.73 8.63 11.77 8.96 11.84 9.27C8.28004 9.09 5.11004 7.38 3.00004 4.79C2.63004 5.42 2.42004 6.16 2.42004 6.94C2.42004 8.43 3.17004 9.75 4.33004 10.5C3.62004 10.5 2.96004 10.3 2.38004 10V10.03C2.38004 12.11 3.86004 13.85 5.82004 14.24C5.19077 14.4122 4.53013 14.4362 3.89004 14.31C4.16165 15.1625 4.69358 15.9084 5.41106 16.4429C6.12854 16.9775 6.99549 17.2737 7.89004 17.29C6.37367 18.4904 4.49404 19.1393 2.56004 19.13C2.22004 19.13 1.88004 19.11 1.54004 19.07C3.44004 20.29 5.70004 21 8.12004 21C16 21 20.33 14.46 20.33 8.79C20.33 8.6 20.33 8.42 20.32 8.23C21.16 7.63 21.88 6.87 22.46 6Z"
+                                        fill="#1A1A1A" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22 12C22 6.48 17.52 2 12 2C6.48 2 2 6.48 2 12C2 16.84 5.44 20.87 10 21.8V15H8V12H10V9.5C10 7.57 11.57 6 13.5 6H16V9H14C13.45 9 13 9.45 13 10V12H16V15H13V21.95C18.05 21.45 22 17.19 22 12Z"
+                                        fill="#1A1A1A" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 3C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19ZM18.5 18.5V13.2C18.5 12.3354 18.1565 11.5062 17.5452 10.8948C16.9338 10.2835 16.1046 9.94 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17C14.6813 12.17 15.0374 12.3175 15.2999 12.5801C15.5625 12.8426 15.71 13.1987 15.71 13.57V18.5H18.5ZM6.88 8.56C7.32556 8.56 7.75288 8.383 8.06794 8.06794C8.383 7.75288 8.56 7.32556 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19C6.43178 5.19 6.00193 5.36805 5.68499 5.68499C5.36805 6.00193 5.19 6.43178 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56ZM8.27 18.5V10.13H5.5V18.5H8.27Z"
+                                        fill="#1A1A1A" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+	
+	
+        
+
+        <div id="login" class="modal login">
+            <div class="modal__dialog modal__dialog--485">
+                <div class="modal__content">
+                    <div class="modal__header">
+                        <div class="heading-row">
+                            <div class="hr-item flex flex-col">
+                                <h2 class="modal__header-title font-[600]">
+                                    Login
+                                </h2>
+                                <p class="text-16 defcolor-06 mt-[15px]">
+                                    Sign in to your account here
+                                </p>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn btn-close p-[20px]" data-close-modal="">
+                            <span class="ico ico-36 justify-center">
+                                <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <g opacity="0.4">
+                                        <path d="M12 12L24 24" stroke="#011F43" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                        <path d="M24 12L12 24" stroke="#011F43" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </g>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                    <div class="modal__body">
+                        <form method="post" class="form">
+                            <div class="form-body">
+                                <div class="row mt-[-15px] gutters-x-20">
+                                    <div class="col-md-12 flex flex-col mb-[-15px] mt-[15px]">
+                                        <div class="flex flex-col mb-[15px]">
+                                            <div class="stroke-row">
+                                                <label class="text-14 mb-[10px] flex items-center">
+                                                    <span>Login</span>
+                                                </label>
+                                            </div>
+                                            <label class="input-wrapp">
+                                                <input type="text" class="input"
+                                                    placeholder="Enter your email...">
+                                            </label>
+                                        </div>
+                                        <div class="flex flex-col mb-[15px]">
+                                            <div class="stroke-row">
+                                                <label class="text-14 mb-[10px] flex items-center">
+                                                    <span>Password</span>
+                                                </label>
+                                                <a href="#" class="font-[500] text-14 color-primary mb-[10px]">
+                                                    Forgot Password?
+                                                </a>
+                                            </div>
+                                            <label class="input-wrapp">
+                                                <input type="text" class="input"
+                                                    placeholder="Enter your password...">
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-footer mt-[40px] items-center text-center">
+                                <button type="submit" class="btn btn--primary btn--lg rounded-full w-full">
+                                    <span class="text-16 font-[500]">
+                                        Login
+                                    </span>
+                                </button>
+                                <div class="mt-[40px]">
+                                    <p class="text-14">
+                                        Don’t have an account?
+                                        <a href="#" class="font-[500] color-primary">
+                                            Sign Up
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="sign-up" class="modal sign-up">
+            <div class="modal__dialog modal__dialog--485">
+                <div class="modal__content">
+                    <div class="modal__header">
+                        <div class="heading-row">
+                            <div class="hr-item flex flex-col">
+                                <h2 class="modal__header-title font-[600]">
+                                    Sign Up
+                                </h2>
+                                <p class="text-16 defcolor-06 mt-[15px]">
+                                    Fill in form to create an account
+                                </p>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn btn-close p-[20px]" data-close-modal="">
+                            <span class="ico ico-36 justify-center">
+                                <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <g opacity="0.4">
+                                        <path d="M12 12L24 24" stroke="#011F43" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                        <path d="M24 12L12 24" stroke="#011F43" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </g>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                    <div class="modal__body">
+                        <form method="post" class="form">
+                            <div class="form-body">
+                                <div class="row mt-[-15px] gutters-x-20">
+                                    <div class="col-md-12 flex flex-col mb-[-15px] mt-[15px]">
+                                        <div class="flex flex-col mb-[15px]">
+                                            <div class="stroke-row">
+                                                <label class="text-14 mb-[10px] flex items-center">
+                                                    <span>Email Address</span>
+                                                </label>
+                                            </div>
+                                            <label class="input-wrapp">
+                                                <input type="text" class="input"
+                                                    placeholder="Enter your email...">
+                                            </label>
+                                        </div>
+                                        <div class="flex flex-col mb-[15px]">
+                                            <div class="stroke-row">
+                                                <label class="text-14 mb-[10px] flex items-center">
+                                                    <span>Password</span>
+                                                </label>
+                                            </div>
+                                            <label class="input-wrapp">
+                                                <input type="text" class="input"
+                                                    placeholder="Enter your password...">
+                                            </label>
+                                        </div>
+                                        <div class="flex flex-col mb-[15px]">
+                                            <div class="stroke-row">
+                                                <label class="text-14 mb-[10px] flex items-center">
+                                                    <span>Confirm Password</span>
+                                                </label>
+                                            </div>
+                                            <label class="input-wrapp">
+                                                <input type="text" class="input"
+                                                    placeholder="Confirm password...">
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-footer mt-[40px] items-center text-center">
+                                <button type="submit" class="btn btn--primary btn--lg rounded-full w-full">
+                                    <span class="text-16 font-[500]">
+                                        Sign Up
+                                    </span>
+                                </button>
+                                <div class="mt-[40px]">
+                                    <p class="text-14">
+                                        Already have an account?
+                                        <a href="#" class="font-[500] color-primary">
+                                            Login
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/jquery/latest/jquery.min.js"></script>
+    <!-- swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <!-- select -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- tippy -->
+    <script src="https://unpkg.com/@popperjs/core@2"></script>
+    <script src="https://unpkg.com/tippy.js@6"></script>
+    <script src="js/tailwind.config.js"></script>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.1/build/js/intlTelInput.js"></script>
+    <!-- custom -->
+    <script src="js/helpers.js"></script>
+    <script src="js/dropdown.js"></script>
+    <script src="js/landing/main-alpha.js"></script>
+    <script src="js/landing/main-bravo.js"></script>
+    <script src="js/landing/main-charlie.js"></script>
+    <script src="js/landing/main-delta.js"></script>
+    <script src="js/custom.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(document).on("submit", ".feedback-ajax-submit", function (e) {
+                e.preventDefault();
+
+                const countryCode = iti.getSelectedCountryData().dialCode
+
+                $("#contact-us").append(`<div class='loader_outer'><span class="loader"></span></div>`)
+                
+                let form = $(this);
+                form.find('.g_captcha_error').html('');
+
+                let g_recaptcha_key = form.data('google-recaptcha-key');
+                let button = $(this).find('button[type=submit]');
+                let formData = new FormData(this);
+                const newPhone = countryCode + formData.get('phone')
+                formData.delete('phone');
+                formData.append("phone", newPhone);
+                let g_token = '';
+                if(form.hasClass('google_recaptcha')){
+
+                    grecaptcha.ready(() => {
+
+                        grecaptcha.execute(g_recaptcha_key, {action: 'contactUsForm'}).then((token) => {
+                            g_token = token;
+
+                            formData.append("g_token", g_token);
+
+                            if (button.hasClass('cursor-wait')) {
+                                return;
+                            }
+
+                            ajaxSubmit(form, formData, button, function (response) {
+
+                                button.removeClass('cursor-wait');
+
+                                if(response.success){
+                                    
+                                    if(response.data.g_captcha_error){
+                                        form.find('.g_captcha_error').html(response.message);
+                                    } else {
+                                        showToast(response.message);
+                                        form.closest('.modal').find('[data-close-modal]').trigger('click');
+                                    }
+
+                                }
+
+                            });
+
+                        });
+                    });
+
+                }
+
+                /*formData.append("g_token", g_token);
+
+                if (button.hasClass('cursor-wait')) {
+                    return;
+                }
+
+                ajaxSubmit(form, formData, button, function (response) {
+                    showToast(response.message);
+                    form.closest('.modal').find('[data-close-modal]').trigger('click');
+                });*/
+            })
+        });
+    </script>
+    
 </body>
+
+
+<!-- Mirrored from www.vnpsolutions.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 25 Jun 2025 11:57:08 GMT -->
 </html>

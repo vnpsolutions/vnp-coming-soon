@@ -1,0 +1,25 @@
+.countrySelect{
+    width: 70px;
+    height: 100%;
+}
+
+.iti--separate-dial-code .iti__selected-flag{
+    background-color: transparent;
+}
+
+.iti--allow-dropdown .iti__flag-container:hover .iti__selected-flag{
+    background-color: transparent;
+}
+
+
+.iti__selected-flag .iti__flag{
+    display: none;
+}
+
+.iti--separate-dial-code .iti__selected-dial-code{
+    margin-left: 0;
+}
+
+.iti__flag-box{
+   display: none;
+}

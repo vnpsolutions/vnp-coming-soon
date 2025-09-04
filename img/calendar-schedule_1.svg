@@ -1,0 +1,12 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.4">
+<path d="M15 6V12" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33 6V12" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="6" y="9" width="36" height="33" rx="3" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 20.8264V24.7241H19.8966" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31.9999 23.2042C28.9466 19.8672 24.0128 19.0388 20.037 21.1957C18.5459 22.0077 17.3207 23.2328 16.5088 24.724" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.2001 32.0001C32.2 32.0553 32.1553 32.1 32.1001 32.1C32.0449 32.1 32.0001 32.0552 32.0001 32C32.0001 31.9448 32.0448 31.9001 32.1 31.9C32.1265 31.9 32.152 31.9105 32.1708 31.9293C32.1896 31.9481 32.2001 31.9736 32.2001 32.0001" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.1 32.0001C24.0999 32.0553 24.0552 32.1 24 32.1C23.9448 32.1 23.9 32.0552 23.9 32C23.9 31.9448 23.9447 31.9001 23.9999 31.9C24.0264 31.9 24.0519 31.9105 24.0707 31.9293C24.0895 31.9481 24.1 31.9736 24.1 32.0001" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.9999 32.0001C15.9998 32.0553 15.9551 32.1 15.8999 32.1C15.8447 32.1 15.7999 32.0552 15.7999 32C15.7999 31.9448 15.8446 31.9001 15.8998 31.9C15.9263 31.9 15.9518 31.9105 15.9706 31.9293C15.9894 31.9481 15.9999 31.9736 15.9999 32.0001" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

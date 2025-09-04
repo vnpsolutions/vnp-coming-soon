@@ -1,0 +1,54 @@
+@media (max-width: 1199.98px) {
+
+}
+
+@media (max-width: 991.98px) {
+
+}
+
+@media (max-width: 767.98px) {
+
+}
+
+@media (max-width: 575.98px) {
+    h2.modal__header-title {
+        font-size: 20px;
+        line-height: 28px;
+    }
+    .modal__header{
+        padding: 32px 68px 15px 28px;
+    }
+    .modal__body{
+        padding: 15px 28px 42px 28px;
+    }
+
+    .captcha-block-wrapper {
+        margin-bottom: 20px;
+        white-space: nowrap;
+    }
+    /* .captcha-block-wrapper {
+        flex-wrap: wrap;
+    } */
+    .captcha-block-wrapper input {
+        max-width: none;
+    }
+    .captcha_input_outer {
+        flex: auto;
+    }
+}
+
+@media (min-width: 576px) {
+
+}
+
+@media (min-width: 768px) {
+
+}
+
+@media (min-width: 992px) {
+
+}
+
+@media (min-width: 1200px) {
+
+}
