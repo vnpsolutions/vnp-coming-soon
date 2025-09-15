@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+
+
+<!-- Added for contact page -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contact | VNP Solutions</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.1/build/css/intlTelInput.css">
+    <link rel="stylesheet" href="css/bootstrap-grid.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/landing/global.css">
+    <link rel="stylesheet" href="css/landing/components/components.css">
+    <link rel="stylesheet" href="css/landing/main-alpha.css">
+    <link rel="stylesheet" href="css/landing/main-bravo.css">
+    <link rel="stylesheet" href="css/landing/main-charlie.css">
+    <link rel="stylesheet" href="css/landing/main-delta.css">
+    <link rel="stylesheet" href="css/landing/media-alpha.css">
+    <link rel="stylesheet" href="css/landing/media-bravo.css">
+    <link rel="stylesheet" href="css/landing/media-charlie.css">
+    <link rel="stylesheet" href="css/landing/media-delta.css">
+    <link rel="stylesheet" href="css/custom.css">
+
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    <style>
+        /* Contact page-only tweaks */
+        .input-wrapp--textarea { height: auto; }
+        .input-wrapp--textarea .input { height: auto; min-height: 160px; resize: vertical; }
+    </style>
+
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__body">
+                <a href="index.html" class="logo header__logo"><img src="img/VNP-logo.svg" alt=""></a>
+                <nav class="header__menu">
+                    <ul class="header__list">
+                        <li><a href="index.html" class="header__link">Home</a></li>
+                        <li><a href="index.html#about" class="header__link">About</a></li>
+                        <li><a href="index.html#analysis" class="header__link">OTA Booking Revenue Analysis</a></li>
+                        <li><a href="index.html#services" class="header__link">OTA Billing Services</a></li>
+                    </ul>
+                </nav>
+                <div class="header__actions">
+                    
+                </div>
+                <div class="header__burger">
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="wrapper header-fixed">
+        <main class="content">
+            <section class="section" id="contact">
+                <div class="container">
+                    <div class="section-head-row text-center">
+                        <h2 class="setion-title">Contact Us</h2>
+                        <p class="section-text">We typically respond within one business day.</p>
+                    </div>
+                    <div class="row g-90 items-start justify-center">
+                        <div class="col-lg-8 col-md-10">
+                            <form id="contact-form" class="form feedback-ajax-submit google_recaptcha" method="post" action="#" data-google-recaptcha-key="6LfT7mspAAAAAPcxpo_ow8Y5q2NDXS9OvszJTdaW">
+                                <div class="form-body">
+                                    <div class="row mt-[-15px] gutters-x-20">
+                                        <div class="col-md-6 flex flex-col mb-[-15px] mt-[15px]">
+                                            <div class="flex flex-col mb-[15px]">
+                                                <div class="stroke-row">
+                                                    <label class="text-14 mb-[10px] flex items-center">
+                                                        <span>Name</span>
+                                                    </label>
+                                                </div>
+                                                <label class="input-wrapp">
+                                                    <input type="text" name="name" class="input" placeholder="Your full name" required>
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6 flex flex-col mb-[-15px] mt-[15px]">
+                                            <div class="flex flex-col mb-[15px]">
+                                                <div class="stroke-row">
+                                                    <label class="text-14 mb-[10px] flex items-center">
+                                                        <span>Email</span>
+                                                    </label>
+                                                </div>
+                                                <label class="input-wrapp">
+                                                    <input type="email" name="email" class="input" placeholder="you@example.com" required>
+                                                </label>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6 flex flex-col mb-[-15px] mt-[15px]">
+                                            <div class="flex flex-col mb-[15px]">
+                                                <div class="stroke-row">
+                                                    <label class="text-14 mb-[10px] flex items-center">
+                                                        <span>Phone</span>
+                                                    </label>
+                                                </div>
+                                                <label class="input-wrapp input-wrapp-phone">
+                                                    <input id="country-phone" type="tel" name="phone" class="input" placeholder="(302) 777-7373" required>
+                                                </label>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6 flex flex-col mb-[-15px] mt-[15px]">
+                                            <div class="flex flex-col mb-[15px]">
+                                                <div class="stroke-row">
+                                                    <label class="text-14 mb-[10px] flex items-center">
+                                                        <span>Company</span>
+                                                    </label>
+                                                </div>
+                                                <label class="input-wrapp">
+                                                    <input type="text" name="company" class="input" placeholder="Company (optional)">
+                                                </label>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-12 flex flex-col mb-[-15px] mt-[15px]">
+                                            <div class="flex flex-col mb-[15px]">
+                                                <div class="stroke-row">
+                                                    <label class="text-14 mb-[10px] flex items-center">
+                                                        <span>Text</span>
+                                                    </label>
+                                                </div>
+                                                <label class="input-wrapp input-wrapp--textarea">
+                                                    <textarea name="message" rows="8" class="input" placeholder="How can we help?" required></textarea>
+                                                </label>
+                                            </div>
+                                            <div class="mt-[10px]">
+                                                <div class="g-recaptcha" data-sitekey="6Ld7J8krAAAAAKCHKtceOXvzvrjfI4t55B19fK59" data-callback="onRecaptchaSuccess" data-expired-callback="onRecaptchaExpired" data-error-callback="onRecaptchaError"></div>
+                                            </div>
+                                            <div class="g_captcha_error text-red-600 text-sm mt-[5px]"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-footer mt-[20px]">
+                                    <button type="submit" class="btn btn--primary btn--lg rounded-full" disabled>
+                                        <span class="text-16 font-[500]">Submit</span>
+                                    </button>
+                                    <!-- <a href="#" id="test-submit-state" class="text-14 underline ml-[12px]">Test submit state</a> -->
+                                </div>
+                            </form>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <a href="#" class="scroll_to_top"></a>
+        
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-top relative">
+                    <img src="img/circle-text.svg" class="image-circle" alt="">
+                    <div class="footer-baner">
+                        <div class="footer-baner__content">
+                            <h3 class="setion-title">Collect <span>100% Revenues</span> Now!</h3>
+                            <div class="section-text">
+                                <p>Unlock the full potential of your earnings by collecting 100% of your revenues
+                                    starting today. Don't leave money on the table; take charge of your financial
+                                    success and collect every penny you're owed now!</p>
+                            </div>
+                            <div class="section-actions">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                   
+                    <a href="index.html" class="footer-logo">
+                        <img src="img/VNP-logo.svg" alt="">
+                    </a>
+                    
+                    <ul class="footer-list">
+                        <li>
+                            <span class="px-[18px]">&copy; 2025 VNP Solutions</span>
+                        </li>
+                        <li>
+                            <a href="privacy.html" class="font-[500]">Privacy Policy</a>
+                        </li>
+                        <li>
+                            <a href="terms.html" class="font-[500]">Terms of Service</a>
+                        </li>
+                        <li>
+                            
+                        </li>
+                    </ul>
+                    <ul class="social-list">
+                        <li>
+                            <a href="#" class="btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22.46 6C21.69 6.35 20.86 6.58 20 6.69C20.88 6.16 21.56 5.32 21.88 4.31C21.05 4.81 20.13 5.16 19.16 5.36C18.37 4.5 17.26 4 16 4C13.65 4 11.73 5.92 11.73 8.29C11.73 8.63 11.77 8.96 11.84 9.27C8.28004 9.09 5.11004 7.38 3.00004 4.79C2.63004 5.42 2.42004 6.16 2.42004 6.94C2.42004 8.43 3.17004 9.75 4.33004 10.5C3.62004 10.5 2.96004 10.3 2.38004 10V10.03C2.38004 12.11 3.86004 13.85 5.82004 14.24C5.19077 14.4122 4.53013 14.4362 3.89004 14.31C4.16165 15.1625 4.69358 15.9084 5.41106 16.4429C6.12854 16.9775 6.99549 17.2737 7.89004 17.29C6.37367 18.4904 4.49404 19.1393 2.56004 19.13C2.22004 19.13 1.88004 19.11 1.54004 19.07C3.44004 20.29 5.70004 21 8.12004 21C16 21 20.33 14.46 20.33 8.79C20.33 8.6 20.33 8.42 20.32 8.23C21.16 7.63 21.88 6.87 22.46 6Z"
+                                        fill="#1A1A1A" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22 12C22 6.48 17.52 2 12 2C6.48 2 2 6.48 2 12C2 16.84 5.44 20.87 10 21.8V15H8V12H10V9.5C10 7.57 11.57 6 13.5 6H16V9H14C13.45 9 13 9.45 13 10V12H16V15H13V21.95C18.05 21.45 22 17.19 22 12Z"
+                                        fill="#1A1A1A" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 3C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19ZM18.5 18.5V13.2C18.5 12.3354 18.1565 11.5062 17.5452 10.8948C16.9338 10.2835 16.1046 9.94 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17C14.6813 12.17 15.0374 12.3175 15.2999 12.5801C15.5625 12.8426 15.71 13.1987 15.71 13.57V18.5H18.5ZM6.88 8.56C7.32556 8.56 7.75288 8.383 8.06794 8.06794C8.383 7.75288 8.56 7.32556 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19C6.43178 5.19 6.00193 5.36805 5.68499 5.68499C5.36805 6.00193 5.19 6.43178 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56ZM8.27 18.5V10.13H5.5V18.5H8.27Z"
+                                        fill="#1A1A1A" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/jquery/latest/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/@popperjs/core@2"></script>
+    <script src="https://unpkg.com/tippy.js@6"></script>
+    <script src="js/tailwind.config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.1/build/js/intlTelInput.js"></script>
+    <script src="js/helpers.js"></script>
+    <script src="js/dropdown.js"></script>
+    <script src="js/landing/main-alpha.js"></script>
+    <script src="js/landing/main-bravo.js"></script>
+    <script src="js/landing/main-charlie.js"></script>
+    <script src="js/landing/main-delta.js"></script>
+    <script src="js/custom.js"></script>
+    <script>
+        var iti;
+        $(document).ready(function () {
+            const phoneInput = document.querySelector('#country-phone');
+            if (phoneInput) {
+                iti = window.intlTelInput(phoneInput, {
+                    initialCountry: 'us',
+                    separateDialCode: true,
+                    utilsScript: 'https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.1/build/js/utils.js'
+                });
+                $(phoneInput).on('countrychange', function(){
+                    $(this).closest('.input-wrapp-phone').toggleClass('dropdown-open', $('.iti__country-list:visible').length>0)
+                });
+            }
+            
+            function setSubmitEnabled(enabled) {
+                const btn = document.querySelector('#contact-form button[type=submit]');
+                if (!btn) return;
+                btn.disabled = !enabled;
+            }
+            window.onRecaptchaSuccess = function () {
+                setSubmitEnabled(true);
+                const err = document.querySelector('#contact-form .g_captcha_error');
+                if (err) err.innerHTML = '';
+            };
+            window.onRecaptchaExpired = function () {
+                setSubmitEnabled(false);
+            };
+            window.onRecaptchaError = function () {
+                setSubmitEnabled(false);
+            };
+            setSubmitEnabled(false);
+
+            $(document).on('submit', '#contact-form', function(e){
+                e.preventDefault();
+                const form = $(this);
+                const button = form.find('button[type=submit]');
+                if (button.hasClass('cursor-wait')) {
+                    return;
+                }
+                const buttonTextEl = button.find('span');
+                const originalBtnText = buttonTextEl.text();
+                const formData = new FormData(this);
+                const dial = iti ? iti.getSelectedCountryData().dialCode : '';
+                if (dial) {
+                    const raw = formData.get('phone') || '';
+                    formData.set('phone', dial + raw);
+                }
+                form.find('.g_captcha_error').html('');
+                const token = (window.grecaptcha && grecaptcha.getResponse()) || '';
+                if (!token) {
+                    form.find('.g_captcha_error').html('Please complete the CAPTCHA.');
+                    return;
+                }
+                const payload = {
+                    name: (formData.get('name') || '').toString(),
+                    email: (formData.get('email') || '').toString(),
+                    phone: (formData.get('phone') || '').toString(),
+                    company: (formData.get('company') || '').toString(),
+                    text: (formData.get('message') || '').toString()
+                };
+
+                button.addClass('cursor-wait');
+                buttonTextEl.text('Sending...');
+
+                fetch('https://vnpsolutions.bubbleapps.io/version-test/api/1.1/wf/contact_vnp', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload),
+                    credentials: 'omit'
+                })
+                .then(async (res) => {
+                    let body;
+                    try { body = await res.json(); } catch(_) { body = null; }
+                    if (res.ok) {
+                        showToast('Thanks! Your message has been sent.');
+                        if (form[0]) { form[0].reset(); }
+                        if (window.grecaptcha) { grecaptcha.reset(); }
+                        setSubmitEnabled(false);
+                    } else {
+                        const msg = (body && (body.message || body.error)) || 'Something went wrong. Please try again.';
+                        form.find('.g_captcha_error').html(msg);
+                    }
+                })
+                .catch(() => {
+                    form.find('.g_captcha_error').html('Network error. Please try again.');
+                })
+                .finally(() => {
+                    button.removeClass('cursor-wait');
+                    buttonTextEl.text(originalBtnText);
+                });
+            });
+
+            $(document).on('click', '#test-submit-state', function(e){
+                e.preventDefault();
+                const btn = document.querySelector('#contact-form button[type=submit]');
+                alert('Submit disabled: ' + (!!btn && btn.disabled));
+            });
+        });
+    </script>
+    
+</body>
+
+</html>
+
